@@ -307,6 +307,7 @@
     <string name="episode_action_play_mirror">Play mirror</string>"
     <string name="episode_action_play_in_format">Play in %s</string>
     <string name="episode_action_auto_download">Auto download</string>
+    <string name="episode_action_download_episode">Select source to download</string>
     <string name="episode_action_download_mirror">Download mirror</string>
     <string name="episode_action_reload_links">Reload links</string>
     <string name="episode_action_download_subtitle">Download subtitles</string>
